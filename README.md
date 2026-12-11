@@ -99,34 +99,7 @@
 
 <div align="center">
 
-<table>
-  <tr>
-    <td>
-      <img src="https://github-readme-stats.vercel.app/api?username=YashJoshi2109&show_icons=true&bg_color=0d1117&title_color=00D4FF&text_color=ffffff&icon_color=00D4FF&border_color=00D4FF&count_private=true&hide_border=false" alt="GitHub Stats" />
-    </td>
-    <td>
-      <img src="https://github-readme-streak-stats.herokuapp.com?user=YashJoshi2109&theme=dark&background=0d1117&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF&sideLabels=ffffff&dates=888888&border=00D4FF&stroke=00D4FF" alt="GitHub Streak" />
-    </td>
-  </tr>
-</table>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YashJoshi2109&layout=compact&bg_color=0d1117&title_color=00D4FF&text_color=ffffff&border_color=00D4FF&hide_border=false&langs_count=10" alt="Top Languages" />
-
-</div>
-
-<br/>
-
-## 📈 Activity Graph
-
-<div align="center">
-
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YashJoshi2109&bg_color=0d1117&color=00D4FF&line=00D4FF&point=ffffff&area=true&area_color=00D4FF&hide_border=false&border_color=00D4FF" alt="Contribution Graph" width="100%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=YashJoshi2109&theme=dark&background=0d1117&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF&sideLabels=ffffff&dates=888888&border=00D4FF&stroke=00D4FF" alt="GitHub Streak" />
 
 </div>
 
@@ -145,7 +118,7 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YashJoshi2109&theme=github_dark" alt="Repos Per Language" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=YashJoshi2109&theme=github_dark" alt="Most Commit Language" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YashJoshi2109&theme=github_dark" alt="Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YashJoshi2109&theme=github_dark&utcOffset=8" alt="Productive Time" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=YashJoshi2109&theme=github_dark&utcOffset=-6" alt="Productive Time" />
 
 </div>
 
